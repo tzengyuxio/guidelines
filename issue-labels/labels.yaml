@@ -1,0 +1,49 @@
+# Single source of truth for the issue label scheme (v2).
+# See README.md for semantics and color rules.
+# Colors are stored as "#RRGGBB" (quoted, otherwise YAML treats # as a comment).
+# Labels named "<scope>/<value>" are exclusive within their scope on Forgejo.
+
+labels:
+  - name: handling/human
+    color: "#1D4ED8"
+    description: 下一步由我處理：判斷、輸入、驗收或需特定權限的操作
+  - name: handling/ai
+    color: "#93C5FD"
+    description: 下一步 AI 可在既有授權內完成，交付可審查成果
+
+  - name: status/ready
+    color: "#2DA44E"
+    description: 內文有「完成條件」，可以開始
+  - name: status/doing
+    color: "#A7F3D0"
+    description: 進行中（也作為已被接手的標記）
+  - name: status/blocked
+    color: "#F59E0B"
+    description: 等外部事件；留言須寫明在等什麼
+
+  - name: priority/high
+    color: "#D73A4A"
+    description: 當前目標受阻或已有近期承諾
+  - name: priority/low
+    color: "#C9CED6"
+    description: 可延後，碰到相關區域時順手處理
+
+  - name: type/feature
+    color: "#D8CCF5"
+    description: 新增或擴充使用者可見的能力
+  - name: type/bug
+    color: "#D8CCF5"
+    description: 既有預期行為失效
+  - name: type/chore
+    color: "#D8CCF5"
+    description: 重構、維護、建置、依賴等例行工作
+  - name: type/docs
+    color: "#D8CCF5"
+    description: 文件是主要交付成果
+  - name: type/research
+    color: "#D8CCF5"
+    description: 先蒐集證據或試驗，再決定後續工作
+
+  - name: note
+    color: "#F3F4F6"
+    description: 不是任務（參考資料、紀錄、清單），不進任何工作清單
