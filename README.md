@@ -7,4 +7,4 @@
 |---|---|
 | [issue-labels/](issue-labels/) | 個人專案與 AI 協作的 issue 標籤規範（GitHub／GitLab／Forgejo 共用） |
 | [repos/](repos/) | 個人 repo 規範：[分類標示（topics）](repos/topics.md)、[命名](repos/naming.md) |
-| [book-scanning/](book-scanning/) | 書籍掃描規範：[圖檔命名](book-scanning/naming.md)、[後製、EXIF 與 cbz 封裝](book-scanning/scan-spec.md) |
+| [book-scanning/](book-scanning/) | 書籍掃描規範：[圖檔命名](book-scanning/naming.md)、[後製、EXIF 與 cbz 封裝](book-scanning/scan-spec.md)、[外來書籍的命名與重新打包](book-scanning/acquired-books.md) |

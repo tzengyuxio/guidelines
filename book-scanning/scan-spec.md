@@ -153,7 +153,7 @@ ResolutionUnit=cm, XResolution=100, YResolution=100   （JFIF + EXIF IFD0 都寫
 - 打包成 `<書名>.cbz`（zip）
 - **cbz 內部扁平**：所有圖檔直接置於壓縮檔根目錄，**不包書名子資料夾**
   （多數 cbz 閱讀器 Komga/YACReader/Kavita/mihon 預期圖檔在根目錄，子資料夾易被誤判成章節/分冊）
-- cbz 檔名空格換 `_`
+- cbz 檔名空格換 `_`（自己掃描的成品；外來書籍保留空白，見 [acquired-books.md](acquired-books.md)）
 - **打包須設 UTF-8 檔名旗標**：檔名含中文（如 `NNN_Unpaged_扉頁.jpg`）時，Info-ZIP `zip` 預設**不設** UTF-8 旗標（bit 0x800），嚴格閱讀器會亂碼。用 **Python `zipfile`**（自動設旗標）或 `zip -UN=UTF8` 打包。建議 `ZIP_STORED`（JPG 已壓縮，免二次壓縮）
 
 ---
